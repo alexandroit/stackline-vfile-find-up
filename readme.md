@@ -10,9 +10,16 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/vfile-find-up/)** | **[npm](https://www.npmjs.com/package/@stackline/vfile-find-up)** | **[Issues](https://github.com/alexandroit/stackline-vfile-find-up/issues)** | **[Repository](https://github.com/alexandroit/stackline-vfile-find-up)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
+
+## What's new in 1.0.3
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities.
 
 ## Why this package?
 
@@ -22,7 +29,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/vfile-find-up@1.0.2` |
+| Package | `@stackline/vfile-find-up@1.0.3` |
 | API target | `vfile-find-up@6.1.0` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
